@@ -1,3 +1,3 @@
 # Quant
-**All my research,projects and everything related to quant finance styas here.**
+**All my research,projects and everything related to quant finance stays here.**
 
