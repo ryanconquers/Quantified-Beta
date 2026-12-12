@@ -1,2 +1,3 @@
 # Quant
-Here resides all my work related to quantitative Finance.major focus is on risk for few months atleast.
+**All my research,projects and everything related to quant finance styas here.**
+
