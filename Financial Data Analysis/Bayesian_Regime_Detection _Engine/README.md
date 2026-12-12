@@ -117,11 +117,17 @@ Evaluation will use time-aware validation to reduce look-ahead bias and avoid in
 7. Model ensembling and probability calibration.
 8. Backtesting, validation, and portfolio risk analysis.
 
-## Project Status
+## Current Research Scope
 
-<em>Research and development in progress.</em>
+The initial research phase focuses on:
 
-The initial phase focuses on understanding market regimes, establishing statistical baselines, and developing a reproducible modelling pipeline. Advanced modelling components will be introduced progressively and evaluated empirically.
+- Understanding market regime characteristics and transition behaviour.
+- Building a historical Indian equity market dataset.
+- Exploring statistical regime detection as a baseline.
+- Investigating the relationship between market returns, volatility, macroeconomic variables and institutional flows.
+- Establishing a reproducible data preparation and evaluation pipeline.
+
+Subsequent phases will investigate Bayesian inference, sequential regime estimation, deep learning approaches, and probabilistic model ensembling.
 
 ## Research Philosophy
 
