@@ -73,3 +73,109 @@ These three factors provide complementary information, but even combining them d
 - Post-Shock does not have to transition directly into Risk-On; the market can stabilise for longer or deteriorate again.
 - Late-Cycle and Transitional are different: Late-Cycle describes a mature expansion with signs of fatigue, while Transitional describes uncertainty around the prevailing regime.
 - Regime classification should reflect the combined evidence and its persistence, not simply eliminate other possible regimes.
+
+## Indian Market Data Ingestion and Exploration
+
+### Q1. Why load 15 years of OHLC data for Nifty 50, Nifty Midcap 100 and Nifty Smallcap 100 instead of using only one index or a shorter historical period?
+
+**Answer:**
+
+We need all three indices to understand the behaviour of different market-capitalisation segments. Using only Nifty 50 would leave out the behaviour of mid-cap and small-cap stocks.
+
+Fifteen years of historical data gives us a sufficiently long observation period to investigate recurring patterns and different market conditions instead of drawing conclusions from a short period.
+
+**Key concepts:**
+- Different market-cap segments can behave differently.
+- Longer historical coverage helps identify recurring patterns.
+- Historical patterns need to be tested rather than assumed to repeat.
+
+---
+
+### Q2. Why load additional datasets such as India VIX, USD/INR, 10Y Gilt, AAA-Gilt spread, FII/DII flows and monthly SIP totals alongside the Nifty indices?
+
+**Answer:**
+
+Market regimes cannot be understood using only index prices. We need additional indicators such as volatility, currency movements, institutional flows and other market variables to understand different dimensions of market behaviour.
+
+**Key concepts:**
+- India VIX: Market volatility and expected uncertainty.
+- USD/INR: Currency movements.
+- 10Y Gilt: Interest-rate environment.
+- AAA-Gilt spread: Credit-market conditions.
+- FII/DII flows: Institutional participation.
+- SIP totals: Domestic investment activity.
+
+---
+
+### Q3. Why calculate mean, standard deviation, skewness and kurtosis of returns for the three indices?
+
+**Answer:**
+
+These statistics help us understand the return behaviour of large-cap, mid-cap and small-cap indices.
+
+- Mean measures average returns.
+- Standard deviation measures variability or volatility.
+- Skewness measures the asymmetry of the return distribution.
+- Kurtosis measures tail heaviness and the propensity for extreme observations.
+
+For example, two indices may have the same average return, but one may have a much higher standard deviation, indicating greater volatility.
+
+**Key concept:** Average returns alone cannot describe the complete risk and return behaviour of an index.
+
+---
+
+### Q4. Why visualise price paths, return distributions, India VIX and FII/DII flows instead of relying only on numerical statistics?
+
+**Answer:**
+
+Visualisation helps identify underlying patterns, trends, fluctuations and unusual behaviour that numerical summaries alone might not reveal.
+
+Two indices can have the same average daily return but very different return distributions and price movements.
+
+**Key concepts:**
+- Price paths show how indices evolve over time.
+- Return distributions show the spread and shape of returns.
+- India VIX charts show changes in market volatility.
+- FII/DII charts show changes in institutional flows.
+
+Statistics summarise numerical behaviour; visualisations help reveal its shape and evolution over time.
+
+---
+
+### Q5. Why check missing values, weekend observations and unusually large returns?
+
+**Answer:**
+
+We need to validate data quality before proceeding with analysis.
+
+- Missing values help identify incomplete observations.
+- Weekend observations need investigation because exchanges generally operate on trading days, although special weekend sessions can occur.
+- Unusually large returns may represent genuine extreme market events or data errors and therefore need investigation.
+
+**Key concepts:**
+- Missing values should not automatically be deleted.
+- Weekend observations should not automatically be treated as errors.
+- Large returns should be investigated rather than automatically removed.
+- Skewness measures asymmetry, while kurtosis measures tail heaviness.
+
+---
+
+### Q6. Why calculate rolling correlations between large-cap, mid-cap and small-cap indices, and across different asset classes?
+
+**Answer:**
+
+We calculate rolling correlations to understand whether different market-cap segments move together or behave differently.
+
+Across asset classes, correlations help us understand historical relationships between equity markets, currencies, volatility and bond-market movements.
+
+**Key concepts:**
+- Correlations reveal the direction and strength of historical relationships.
+- Rolling correlations show how these relationships change over time.
+- Correlation does not establish causation.
+- Correlation alone cannot predict future market movements.
+
+---
+
+### Overall takeaway
+
+this strengthened my understanding of how historical market data is collected, validated, explored and statistically examined before it can be used in a quantitative market-regime detection framework.
