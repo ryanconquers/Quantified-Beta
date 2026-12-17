@@ -179,3 +179,19 @@ Across asset classes, correlations help us understand historical relationships b
 ### Overall takeaway
 
 this strengthened my understanding of how historical market data is collected, validated, explored and statistically examined before it can be used in a quantitative market-regime detection framework.
+
+## Frequentist Hidden Markov Model (Regime Persistence)
+
+### Q1. If a regime has a stay probability of 0.80, what does "leaving" mean and how long does the regime last on average?
+
+**Answer:**
+
+The stay probability is the chance that tomorrow is in the same regime as today. "Leaving" means the regime ends and the market switches to a different regime. With a stay probability of 0.80, the chance of leaving on any given day is 1 - 0.80 = 0.20. The average length of the regime is 1 / 0.20 = 5 days.
+
+**Key concepts:**
+- Stay probability: the diagonal of the transition matrix; the chance the regime continues tomorrow.
+- Leaving probability = 1 - stay probability.
+- Expected regime duration = 1 / (1 - stay probability).
+- Higher stay probability means a stickier, longer-lasting regime (0.96 -> 25 days, 0.90 -> 10 days, 0.80 -> 5 days).
+
+---
