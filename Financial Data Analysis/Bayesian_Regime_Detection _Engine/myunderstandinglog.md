@@ -195,3 +195,15 @@ The stay probability is the chance that tomorrow is in the same regime as today.
 - Higher stay probability means a stickier, longer-lasting regime (0.96 -> 25 days, 0.90 -> 10 days, 0.80 -> 5 days).
 
 ---
+
+### Q2. Why do we fit the regime model on returns instead of the Nifty price level?
+
+**Answer:**
+
+In 2013 Nifty went from 6,000 to 6,012 in a week and in 2026 from 26,000 to 26,052. Both are +0.2%. By seeing the returns, the model recognises both 2013 and 2026 as the same kind of market, because even if the starting points and years are different, the only thing the model sees is the percentage change. If it saw prices (6,012 vs 26,052), the two weeks would look different.
+
+**Key concepts:**
+- Returns look the same whatever the price level; prices do not.
+- So a "calm" state learned on returns can come back in any year.
+
+---
