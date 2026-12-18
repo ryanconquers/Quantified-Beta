@@ -207,3 +207,12 @@ In 2013 Nifty went from 6,000 to 6,012 in a week and in 2026 from 26,000 to 26,0
 - So a "calm" state learned on returns can come back in any year.
 
 ---
+
+### Q3. Why does BIC rank a bigger model last even though it fits the data better?
+**Answer:** BIC = misfit + penalty for every parameter, lower is better. Small model: 9600 + (20*4) = 9680. Big model: 9560 + (80*4) = 9880, so the small model wins. The big model loses because even though it improves the misfit by 40, it pays even more (240) because of its 60 extra parameters.
+
+**Key concepts:**
+- BIC trades fit against number of parameters
+- A bigger model wins only if its fit improvement is larger than its extra penalty
+
+---
