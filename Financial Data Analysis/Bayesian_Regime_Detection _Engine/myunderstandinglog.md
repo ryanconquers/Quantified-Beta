@@ -216,3 +216,11 @@ In 2013 Nifty went from 6,000 to 6,012 in a week and in 2026 from 26,000 to 26,0
 - A bigger model wins only if its fit improvement is larger than its extra penalty
 
 ---
+### Q4. In a backtest, can you use the HMM's smoothed probability or only the filtered one?
+**Answer:** Only the filtered one. On 13 March you don't know what happens on 20 March. The smoothed number is calculated using 20 March data, which doesn't exist yet on 13 March. Using the smoothed number in a backtest is cheating because it's calculated from data which hasn't arrived yet.
+
+**Key concepts:**
+- Filtered = uses data up to today only; smoothed = also uses future data
+- Using future data in a backtest = look-ahead bias, so the profits aren't achievable
+
+---
