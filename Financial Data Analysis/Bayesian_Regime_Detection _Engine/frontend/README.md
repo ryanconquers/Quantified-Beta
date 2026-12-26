@@ -10,6 +10,7 @@ A website that shows what the regime detection engine believed on each day, how 
 | `data/engine.js` | The data the screen reads. Made by the script, so do not edit it by hand |
 | `js/core.js` | Dates, number formats and small helpers |
 | `js/panes.js` | The time charts and the shared date cursor |
+| `js/landscape.js` | The five ridges you can turn |
 | `js/monitor.js` | The Monitor screen |
 | `js/views.js` | Models, Confidence, Stress, Backtest and Method |
 | `js/app.js` | Tabs, keys and links |
@@ -18,4 +19,6 @@ After running the notebooks again, update the screen with `python build_data.py`
 
 This is a study of past data. It is not live and it is not advice.
 
-Typeface: IBM Plex Sans Condensed, under the SIL Open Font License (`fonts/OFL.txt`).
+After changing a file here, raise the number after `?v=` in `index.html`, so browsers fetch the new copy.
+
+Typeface: Geist, under the SIL Open Font License (`fonts/OFL.txt`).
