@@ -1,0 +1,11 @@
+,Taper tantrum 2013,IL&FS 2018,Covid 2020,Election 2024
+HMM regime at window start,Post-Shock,Late-Cycle,Risk-On,Late-Cycle
+HMM regime on day before shock,Transitional,Late-Cycle,Transitional,Post-Shock
+HMM first Risk-Off after shock,2013-06-20 (day 21),2018-10-05 (day 13),2020-02-28 (day 4),2024-06-04 (day 0)
+HMM % of days Risk-Off after shock,47,58,39,67
+Ensemble first Risk-Off (5d ahead),n/a,n/a,2020-02-28 (day 4),2024-06-04 (day 0)
+Changepoint alarms in window,none,none,"2020-03-12 (day 12), 2020-05-11 (day 49)",2024-06-03 (day -1)
+Flag: rupee stress,2013-05-20 (day -2),2018-08-29 (day -11),2020-02-24 (day 0),never
+Flag: small-cap gap,2013-06-26 (day 25),2018-09-21 (day 4),2020-03-13 (day 13),never
+Flag: VIX spike,2013-06-24 (day 23),2018-10-03 (day 11),2020-03-02 (day 5),2024-05-31 (day -2)
+"ACI list size, 10 days before -> 10 days after",n/a,n/a,n/a,3.0 -> 3.9
