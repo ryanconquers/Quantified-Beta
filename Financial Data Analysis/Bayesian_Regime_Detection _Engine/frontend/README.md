@@ -11,6 +11,7 @@ A website that shows what the regime detection engine believed on each day, how 
 | `js/core.js` | Dates, number formats and small helpers |
 | `js/panes.js` | The time charts and the shared date cursor |
 | `js/landscape.js` | The five ridges you can turn |
+| `js/intro.js` | The opening page |
 | `js/monitor.js` | The Monitor screen |
 | `js/views.js` | Models, Confidence, Stress, Backtest and Method |
 | `js/app.js` | Tabs, keys and links |
